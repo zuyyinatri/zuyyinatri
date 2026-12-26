@@ -22,7 +22,8 @@ I'm particularly interested in algorithms, mathematics, and problem solving. I e
 
 **Database**
 
-[![Database](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
+[![Database](https://skillicons.dev/icons?i=postgres)](https://skillicons.dev)
+
 
 **Tools & Environment**
 
