@@ -16,9 +16,8 @@ I'm particularly interested in algorithms, mathematics, and problem solving. I e
 
 ### Tech Stack
 
-**Languages**
-
-[![Languages](https://skillicons.dev/icons?i=c,cpp,php,js,py)](https://skillicons.dev)
+### Languages & Web Technologies
+[![Languages](https://skillicons.dev/icons?i=c,cpp,php,js,py,html,css)](https://skillicons.dev)
 
 **Database**
 
