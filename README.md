@@ -16,21 +16,15 @@ I'm particularly interested in algorithms, mathematics, and problem solving. I e
 
 ### Tech Stack
 
-### Languages & Web Technologies
-[![Languages](https://skillicons.dev/icons?i=c,cpp,php,js,py,html,css)](https://skillicons.dev)
+### Languages
+[![Languages](https://skillicons.dev/icons?i=c,cpp,php,js,py,bash)](https://skillicons.dev)
 
-**Database**
+### Typesetting
+[![LaTeX](https://skillicons.dev/icons?i=latex)](https://skillicons.dev)
 
+### Database
 [![Database](https://skillicons.dev/icons?i=postgres)](https://skillicons.dev)
 
-
-**Tools & Environment**
-
+### Tools & Environment
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)](https://skillicons.dev)
-
----
-
-### GitHub Contributions
-
-![GitHub Snake](https://raw.githubusercontent.com/zuyyinatri/zuyyinatri/output/github-snake.svg)
 
