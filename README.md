@@ -12,7 +12,15 @@ I'm particularly interested in algorithms, mathematics, and problem solving. I e
 - 🤖 Curious about Artificial Intelligence and Machine Learning.
 - 🌱 Always learning something new!
 
+### Currently Learning
+- Linux System Programming
+- Cybersecurity & CTF
+- Data Structures and Algorithms
+- Backend Development
+
 ---
+
+![Profile Views](https://komarev.com/ghpvc/?username=zuyyinatri&color=blueviolet)
 
 ### Tech Stack
 
