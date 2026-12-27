@@ -22,9 +22,9 @@ I'm particularly interested in algorithms, mathematics, and problem solving. I e
 
 ### 🛠️ Tech Stack
 
-**Languages**
+**Languages and Web Technologies**
 
-[![Languages](https://skillicons.dev/icons?i=c,cpp,php,js,py,bash)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=c,cpp,php,js,py,html,css,bash)](https://skillicons.dev)
 
 **Typesetting**
 
