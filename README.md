@@ -39,6 +39,11 @@ I'm particularly interested in algorithms, mathematics, and problem solving. I e
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)](https://skillicons.dev)
 
 ---
+### GitHub Contributions
+
+![GitHub Snake](https://raw.githubusercontent.com/zuyyinatri/zuyyinatri/output/github-snake.svg)
+
+--
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=zuyyinatri&color=blueviolet&style=flat" alt="Profile Views" />
